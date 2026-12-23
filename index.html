@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Mercy | Builder de Roblox</title>
-<meta name="claude:search" content="Portafolio de Mercy, builder de Roblox Studio que también hace GUI, scripting y animación. Diseño oscuro con azul, secciones de inicio, proyectos y contacto con Discord, YouTube y Roblox.">
+<meta name="claude:search" content="Portafolio de Mercy, builder de Roblox Studio que también hace GUI, scripting y animación. Diseño oscuro navideño con nieve, secciones de inicio, proyectos y contacto con Discord, YouTube y Roblox.">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&display=swap">
 <style>
-:root{color-scheme:dark;--line:#ffffff17;--card:#ffffff09;--mut:#9aa4b8;--a:#3ea6ff;--b:#6ff0ff;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+:root{color-scheme:dark;--line:#ffffff17;--card:#ffffff09;--mut:#9aa4b8;--a:#ff4d5e;--b:#4fe08a;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
 *{box-sizing:border-box}
 body{margin:0;background:#05070d;color:#f3f6fc;font:400 16px/1.7 Sora,system-ui,sans-serif}
 body::before{content:"";position:fixed;inset:0;z-index:-1;background:linear-gradient(var(--line) 1px,transparent 1px) 0 0/48px 48px,linear-gradient(90deg,var(--line) 1px,transparent 1px) 0 0/48px 48px;-webkit-mask:radial-gradient(70% 60% at 50% 10%,#000,transparent);mask:radial-gradient(70% 60% at 50% 10%,#000,transparent)}
@@ -23,7 +23,7 @@ section{display:none;padding:52px 0;text-align:center}section.on{display:block;a
 .av span{position:relative;width:100%;height:100%;border-radius:50%;background:#0b101b;display:grid;place-items:center;font-size:3rem;font-weight:800;overflow:hidden}.av img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .av .deco{inset:-10%;width:120%;height:120%;pointer-events:none}.av.con::before{display:none}
 @keyframes spin{to{transform:rotate(1turn)}}
-h1{font-size:clamp(3.2rem,14vw,7rem);line-height:1;margin:0 0 14px;letter-spacing:-.04em;background:linear-gradient(#fff 40%,#7f9cc4);-webkit-background-clip:text;background-clip:text;color:transparent}
+h1{font-size:clamp(3.2rem,14vw,7rem);line-height:1;margin:0 0 14px;letter-spacing:-.04em;background:linear-gradient(#fff 40%,#ffb3b9);-webkit-background-clip:text;background-clip:text;color:transparent}
 h2{font-size:1.8rem;margin:0 0 26px}
 p{color:var(--mut);max-width:520px;margin:0 auto 24px}
 .btn{display:inline-block;margin:5px;padding:12px 24px;border-radius:12px;border:1px solid var(--line);background:var(--card);font:600 .9rem Sora,sans-serif;color:#fff;cursor:pointer;transition:.2s}
@@ -31,7 +31,7 @@ p{color:var(--mut);max-width:520px;margin:0 auto 24px}
 .main{background:#fff;color:#05070d}
 .g{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:14px;margin-top:44px;text-align:left}
 .card{border:1px solid var(--line);background:var(--card);border-radius:20px;padding:22px;transition:.25s}
-.card:hover{border-color:var(--a);box-shadow:0 0 34px #3ea6ff33;transform:translateY(-4px)}
+.card:hover{border-color:var(--a);box-shadow:0 0 34px #ff4d5e33;transform:translateY(-4px)}
 .card h3{margin:0;font-size:1.05rem}.card p{margin:4px 0 0;font-size:.88rem}
 .bar{height:4px;border-radius:4px;background:var(--line);margin-top:16px}
 .bar i{display:block;height:100%;width:var(--v);border-radius:4px;background:linear-gradient(90deg,var(--a),var(--b))}
@@ -39,13 +39,19 @@ p{color:var(--mut);max-width:520px;margin:0 auto 24px}
 footer{text-align:center;color:var(--mut);font-size:.8rem;padding:20px}
 :focus-visible{outline:2px solid var(--b);outline-offset:3px}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+.nieve{position:fixed;inset:-200px 0 0;pointer-events:none;z-index:5;background:radial-gradient(3px 3px at 20px 30px,#fff,#fff0),radial-gradient(2px 2px at 130px 90px,#fffc,#fff0),radial-gradient(2px 2px at 70px 160px,#fff9,#fff0);background-size:200px 200px;animation:nieva 9s linear infinite;opacity:.6}
+@keyframes nieva{to{transform:translateY(200px)}}
+.gorro{position:absolute;top:-22px;right:-8px;width:74px;z-index:3;transform:rotate(18deg);pointer-events:none}
+html,body{min-height:100%}body{display:flex;flex-direction:column}.w{width:100%}
+.suelo{display:block;width:100%;height:90px;margin-top:auto;flex:none}
 </style>
 </head>
 <body>
+<div class="nieve" aria-hidden="true"></div>
 <div class="w">
 <nav><a href="#inicio">Inicio</a><a href="#proyectos">Proyectos</a><a href="#contacto">Contacto</a></nav>
 <section id="inicio">
-<div class="av"><span>M<img src="foto.png" alt="Avatar de Mercy" onerror="this.remove()"></span></div>
+<div class="av"><svg class="gorro" viewBox="0 0 100 80" aria-hidden="true"><path d="M12 62Q30 0 68 14Q90 24 90 52Q72 30 74 62Z" fill="#e5283c"/><rect x="6" y="58" width="76" height="16" rx="8" fill="#fff"/><circle cx="89" cy="55" r="10" fill="#fff"/></svg><span>M<img src="foto.png" alt="Avatar de Mercy" onerror="this.remove()"></span></div>
 <h1>Mercy</h1>
 <p>Builder de Roblox Studio con 3 años de experiencia. Comisiones abiertas. En Roblox soy 27Z (@PlagaDev).</p>
 <a class="btn main" href="#contacto">Pedir comisión</a><a class="btn" href="#proyectos">Ver proyectos</a>
@@ -72,8 +78,9 @@ footer{text-align:center;color:var(--mut);font-size:.8rem;padding:20px}
 <a class="btn" href="https://www.youtube.com/@itpsito" target="_blank" rel="noopener">YouTube</a>
 <a class="btn" href="https://www.roblox.com/es/users/11148510962/profile" target="_blank" rel="noopener">Roblox</a>
 </section>
-<footer>© 2026 Mercy</footer>
+<footer>Felices fiestas 🎄 © 2026 Mercy</footer>
 </div>
+<svg class="suelo" viewBox="0 0 1200 90" preserveAspectRatio="none" aria-hidden="true"><path d="M0 45Q100 5 230 38T480 34Q600 0 730 36T980 30Q1100 8 1200 40V90H0Z" fill="#cfe0f5"/><path d="M0 62Q150 35 320 60T650 55Q800 30 940 58T1200 56V90H0Z" fill="#fff"/></svg>
 <script>
 function ver(){const id=['proyectos','contacto'].includes(location.hash.slice(1))?location.hash.slice(1):'inicio';
 document.querySelectorAll('section').forEach(s=>s.classList.toggle('on',s.id===id));
